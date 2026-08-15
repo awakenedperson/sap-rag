@@ -8,6 +8,14 @@ OUT.mkdir(exist_ok=True)
 SOURCE = [
     ("Getting Started with SAP Datasphere.pdf", None, None)
 ]
+NOISE = {
+    "Getting Started with SAP Datasphere",
+}
+
+def clean(text: str) -> str:
+    kept = [line for line in text.splitlines() if line.strip() not in NOISE]
+    return "\n".join(kept)
+
 for name, first, last in SOURCE:
     reader = PdfReader (DATA / name)
     start = (first or 1) -1
@@ -15,6 +23,8 @@ for name, first, last in SOURCE:
     pages = reader.pages[start:end]
     
     text = "\n\n".join(page.extract_text() or "" for page in pages)
+    
+    text = clean("\n\n".join(page.extract_text() or "" for page in pages))
     
     stem = Path(name).stem
     label = f"-p{first}-{last}" if first else ""
