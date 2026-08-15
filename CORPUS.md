@@ -4,7 +4,7 @@ Scope: getting data into SAP Datasphere, modelling it, and consuming it in Analy
 
 | File | Source | Pages | Notes |
 |---|---|---|---|
-| DSP01_EN_Col14.pdf | saplearninghub.plateau.com, public | 318 | offcial |
+| Getting Started with SAP Datasphere.pdf | help.sap.com, public | 56 | official |
 
-Total: 318 pages. 
+Total: 56 pages. 
 Excluded: Anything client-specific.
