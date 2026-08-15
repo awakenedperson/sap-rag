@@ -7,7 +7,9 @@ authors = [
     { name = "Ali Karimov", email = "ali.karimoff@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pypdf>=6.16.1",
+]
 
 [project.scripts]
 sap-rag = "sap_rag:main"
